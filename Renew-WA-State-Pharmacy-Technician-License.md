@@ -9,4 +9,4 @@ Pharmacy Technicians are required 20 hours for a two-year renewal cycle, all of 
 
 #### ASHP CEs courses: https://elearning.ashp.org/catalog/default
 #### Take CEs courses with ASHP. Then, process earned CEs credits to NABP account through ASHP website. 
-#### CEs credits can be monitor at NABP website: https://dashboard.nabp.pharmacy/#/dashboard/home
+#### CEs credits can be monitored at NABP website: https://dashboard.nabp.pharmacy/#/dashboard/home
