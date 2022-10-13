@@ -1,1 +1,1 @@
-# Welcome to the yWiki wiki!
+# Welcome to the yWiki!
