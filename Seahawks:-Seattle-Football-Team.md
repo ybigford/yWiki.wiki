@@ -1,1 +1,1 @@
-# Seahawks
+# Seattle Seahawks
