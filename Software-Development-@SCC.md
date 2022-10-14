@@ -1,5 +1,5 @@
 # AAS-T in Information Technology: Software Development
-## Seattle Central College 
+## Seattle Central College: https://seattlecentral.edu
 ### Required Courses
 <html>
 <body>
@@ -22,5 +22,3 @@ Capstone | IT 228 | 5.0 |  
 Software Development Career Strategies | IT 229 | 2.0
 
 <!--EndFragment-->
-
-https://seattlecentral.edu
