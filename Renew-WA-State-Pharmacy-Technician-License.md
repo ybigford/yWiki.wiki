@@ -1,7 +1,8 @@
 ## There are two login steps to renew online: 
 1. Login to Secure Access Washington (SAW): https://secureaccess.wa.gov/myAccess/saw/select.do
 2. Login to the Department of Health HSQA Online Services after logging into SAW.
-3. More info, visit: https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/license-renewals/renewals-online#
+
+For more info, visit: https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/license-renewals/renewals-online#
 
 
 ### Continuing Education requirements:
