@@ -23,3 +23,4 @@ Software Development Career Strategies | IT 229 | 2.0
 
 <!--EndFragment-->
 
+https://seattlecentral.edu
